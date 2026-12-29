@@ -18,8 +18,8 @@ class MM(BaseImageDataset):
         self.query_dir = osp.join(self.dataset_dir, 'query')
         self.gallery_dir = osp.join(self.dataset_dir, 'bounding_box_test')
 
-        market_dir = '/home/michuan.lh/datasets/market1501/bounding_box_train'
-        msmt_dir = '/home/michuan.lh/datasets/MSMT17/train'
+        market_dir = 'upstream_local_path'
+        msmt_dir = 'upstream_local_path'
         train = self.process_msmt(msmt_dir)
         train.extend(self.process_label(market_dir,b_pid=1041,b_camid=15))
 

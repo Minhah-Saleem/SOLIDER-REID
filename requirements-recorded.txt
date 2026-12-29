@@ -1,0 +1,14 @@
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+timm==0.3.2
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+pillow==12.2.0
+opencv-python==4.13.0.92
+yacs==0.1.8
+PyYAML==6.0.3
+gdown==6.5.1
+h5py==3.16.0
+threadpoolctl==3.6.0
